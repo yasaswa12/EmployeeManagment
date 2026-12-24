@@ -12,7 +12,7 @@ The application allows users to perform CRUD (Create, Read, Update, Delete) oper
 
 ### 1. Add Employee
 
-![Add Employee](ProjectScreenShots/AddEmployee.png)
+![Add Employee](ProjectScreenShots/AddEmploye.png)
 
 ### 2. Employee Dashboard
 
