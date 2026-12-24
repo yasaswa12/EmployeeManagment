@@ -6,6 +6,28 @@ The **Employee Management System** is a web-based application developed using Ja
 
 The application allows users to perform CRUD (Create, Read, Update, Delete) operations on employee records. It provides an organized way to store, retrieve, update, and delete employee details through a user-friendly interface.
 
+---
+
+## 📸 Application Screenshots
+
+### 1. Add Employee
+
+![Add Employee](ProjectScreenShots/AddEmployee.png)
+
+### 2. Employee Dashboard
+
+![Employee Dashboard](ProjectScreenShots/EmployeeDashboard.png)
+
+### 3. Update Employee
+
+![Update Employee](ProjectScreenShots/UpdateEmployee.png)
+
+### 4. Delete Employee
+
+![Delete Employee](ProjectScreenShots/DeleteEmployee.png)
+
+---
+
 ## 🚀 Features
 
 - **Add Employee:** Register new employees with their details.
@@ -14,6 +36,8 @@ The application allows users to perform CRUD (Create, Read, Update, Delete) oper
 - **Delete Employee:** Remove employee records from the database.
 - **Employee Details:** Store employee name, email, salary, department, and designation.
 - **Database Integration:** Persist employee information using MySQL.
+
+---
 
 ## 🛠️ Technologies Used
 
@@ -30,6 +54,8 @@ The application allows users to perform CRUD (Create, Read, Update, Delete) oper
 | JSP / Thymeleaf | Dynamic web pages (as implemented) |
 | Maven | Dependency management |
 | Eclipse IDE | Development environment |
+
+---
 
 ## 🏗️ Project Architecture
 
@@ -56,15 +82,23 @@ EmployeeManagement/
 │   ├── application.properties
 │   └── templates/
 │
+├── ProjectScreenShots/
+│   ├── AddEmployee.png
+│   ├── DeleteEmployee.png
+│   ├── EmployeeDashboard.png
+│   └── UpdateEmployee.png
+│
 ├── pom.xml
 └── README.md
 ```
 
+---
+
 ## 🗄️ Database Structure
 
-**Database Name:** employeedb
+**Database Name:** `employeedb`
 
-**Employee Table**
+### Employee Table
 
 | Column | Data Type | Description |
 |---|---|---|
@@ -74,6 +108,8 @@ EmployeeManagement/
 | salary | DOUBLE | Employee Salary |
 | department | VARCHAR | Employee Department |
 | designation | VARCHAR | Employee Designation |
+
+---
 
 ## ⚙️ Installation and Setup
 
@@ -85,85 +121,4 @@ git clone https://github.com/your-username/EmployeeManagement.git
 
 ### 2. Open the Project
 
-- Open Eclipse IDE.
-- Import the project as an Existing Maven Project.
-- Wait for Maven dependencies to download.
-
-### 3. Create MySQL Database
-
-```sql
-CREATE DATABASE employeedb;
-```
-
-Create the employee table:
-
-```sql
-CREATE TABLE employee (
-    id INT PRIMARY KEY AUTO_INCREMENT,
-    name VARCHAR(100),
-    email VARCHAR(100),
-    salary DOUBLE,
-    department VARCHAR(100),
-    designation VARCHAR(100)
-);
-```
-
-### 4. Configure Database Connection
-
-Update `application.properties`:
-
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/employeedb
-spring.datasource.username=root
-spring.datasource.password=your_password
-
-spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-```
-
-### 5. Run the Application
-
-- Run the main Spring Boot application class.
-- Ensure MySQL is running.
-- Open your browser and access the application.
-
-```text
-http://localhost:8080/
-```
-
-## 📖 Concepts Implemented
-
-- Spring Boot Application Configuration
-- Spring MVC Architecture
-- DispatcherServlet
-- Dependency Injection
-- Inversion of Control (IoC)
-- Model-View-Controller (MVC)
-- JdbcTemplate
-- DAO Pattern
-- SQL Queries
-- CRUD Operations
-- MySQL Database Connectivity
-- Form Handling
-- Exception Handling
-
-## 🎯 Learning Outcomes
-
-- Understanding Spring MVC request-response flow.
-- Implementing CRUD operations using JdbcTemplate.
-- Connecting Spring Boot applications with MySQL.
-- Understanding Dependency Injection and IoC.
-- Separating application logic using MVC architecture.
-- Performing database operations using SQL queries.
-
-## 👨‍💻 Developer
-
-**Project:** Employee Management System  
-**Language:** Java  
-**Framework:** Spring Boot  
-**Database:** MySQL  
-**Architecture:** MVC  
-**Build Tool:** Maven
-
----
-
-⭐ If you find this project useful, consider giving it a star!
+1. Open Eclipse IDE.
